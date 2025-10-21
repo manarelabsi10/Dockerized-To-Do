@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  height: 100vh;
+  /*background: linear-gradient(to right, #491b2c, #7e3a4f, #bb5d89);*/
+ background: url('images/debby-hudson-vjd2tZjCIuY-unsplash.jpg') no-repeat center center/cover;
+ opacity: 0.9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 600px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15); /* 👈 ظل خفيف */
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.container:hover {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25); /* 👈 عند الوقوف عليه */
+}
+
+
+.todo-app h1 {
+  margin-bottom: 20px;
+  color: #550307;
+  text-align: center;
+}
+
+.input-row {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.input-row input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 10px 0 0 10px;
+  background: #f1f1f1;
+}
+.input-row input:focus {
+  outline: none; 
+  border: 2px solid #550307;
+  background: #fff7f7;
+}
+
+
+.input-row button {
+  padding: 10px 20px;
+  border: none;
+  background: #550307;
+  color: white;
+  border-radius: 0 10px 10px 0;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.input-row button:hover {
+  background: #ad262d;
+
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  background: #e7e6e6;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 18px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+  transition: all 0.25s ease-in-out;
+  animation: fadeIn 0.3s ease-in; }
+
+ul li:hover {
+  background: #f8f8f8;
+  transform: scale(1.05); 
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2); 
+}
+
+
+ul li.checked {
+  text-decoration: line-through;
+  color: gray;
+  opacity: 0.8;
+}
+
+ul li a {
+  text-decoration: none;
+  color: #ff5e57;
+  font-weight: bold;
+  font-size: 20px;
+  transition: transform 0.2s;
+}
+
+ul li a:hover {
+  transform: scale(1.2);
+}
+
+ul li.empty {
+  text-align: center;
+  color: #777;
+  font-style: italic;
+  background: none;
+  box-shadow: none;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
